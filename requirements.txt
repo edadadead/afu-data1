@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+ddgs
+wikipedia-api
+pydantic
